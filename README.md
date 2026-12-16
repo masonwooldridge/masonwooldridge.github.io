@@ -1,6 +1,6 @@
 # Mason Wooldridge — Computer Science Student + Developer Portfolio
 
-A cinematic, responsive portfolio that presents my education, professional software experience at Valvoline, AI research, and personal projects.
+A cinematic, responsive portfolio that presents my education, AI engineering at SVN Stone, enterprise software experience at Valvoline, and personal projects.
 
 ## What it demonstrates
 
@@ -31,9 +31,10 @@ Then open `http://127.0.0.1:4180`.
 
 ## Featured work
 
-- Intelligent tutoring systems research
-- C++ Pyraminx solver using A* search and a custom heuristic
-- Interactive browser game with dynamic state progression
+- StatSplice, a published sports draft game
+- StudyingMadeEasy, a retrieval-augmented AI study platform
+- Pyraminx Search Lab, a C++ search algorithm visualizer
+- StackSynergy, a trading card collection and deck-building tool
 
 ## Links
 
