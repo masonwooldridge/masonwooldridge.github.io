@@ -4,20 +4,19 @@ A cinematic, responsive portfolio that presents my education, AI engineering at 
 
 ## What it demonstrates
 
-- Real-time Three.js planet rendering with directional lighting and custom atmosphere shaders
-- Procedural Saturn rings and a canvas-based animated starfield
+- A raw WebGL2 "taffy planet" hero: a 128×128 mesh warped by gaussian grabs (up to four pointers), released on a damped spring, with sphere shading from equirectangular planet textures and a heat glow the longer it is stretched
+- Let go and the planet becomes the next one (Earth, Mars, Jupiter, Neptune, Venus, Saturn)
+- Light and dark themes, remembered between visits
 - Responsive layouts designed for desktop and mobile
 - Motion that respects `prefers-reduced-motion`
 - Accessible navigation, labels, forms, and external-link behavior
-- Project and experience summaries optimized for quick recruiter scanning
 
 ## Technical stack
 
-- HTML5
-- CSS3
-- JavaScript
-- Three.js / WebGL
-- Anime.js
+- HTML5, CSS3, JavaScript (ES modules, no build step)
+- WebGL2 / GLSL
+
+The hero interaction is adapted from the Otis build in the Scrolltide AI Studio skill.
 
 ## Run locally
 
