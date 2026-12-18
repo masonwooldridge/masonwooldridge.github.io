@@ -1,15 +1,14 @@
 # Mason Wooldridge — Computer Science Student + Developer Portfolio
 
-A cinematic, responsive portfolio that presents my education, AI engineering at SVN Stone, enterprise software experience at Valvoline, and personal projects.
+A responsive portfolio that presents my education, AI engineering at SVN Stone, enterprise software experience at Valvoline, and personal projects, with screenshots of each project.
 
 ## What it demonstrates
 
 - A raw WebGL2 "taffy planet" hero: a 128×128 mesh warped by gaussian grabs (up to four pointers), released on a damped spring, with sphere shading from equirectangular planet textures and a heat glow the longer it is stretched
 - Let go and the planet becomes the next one (Earth, Mars, Jupiter, Neptune, Venus, Saturn)
-- Light and dark themes, remembered between visits
 - Responsive layouts designed for desktop and mobile
 - Motion that respects `prefers-reduced-motion`
-- Accessible navigation, labels, forms, and external-link behavior
+- Accessible navigation, labels and external-link behavior
 
 ## Technical stack
 

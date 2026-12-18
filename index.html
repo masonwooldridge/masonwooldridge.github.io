@@ -3,247 +3,181 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="theme-color" content="#e8ebf1">
-    <title>Mason Wooldridge — CS + AI Student & Developer</title>
-    <meta name="description" content="Mason Wooldridge, AI Engineering and Solutions Analyst Intern at SVN Stone and University of Kentucky senior with software development experience at Valvoline.">
-    <meta property="og:title" content="Mason Wooldridge — CS + AI Student & Developer">
-    <meta property="og:description" content="AI engineering, workflow automation, full-stack software projects, and professional experience in Lexington, Kentucky.">
+    <meta name="theme-color" content="#0a0e24">
+    <title>Mason Wooldridge — Software Engineer</title>
+    <meta name="description" content="Mason Wooldridge: software engineer graduating from the University of Kentucky in May 2027, AI Engineering Intern at SVN Stone, previously at Valvoline. Open to full-time engineering roles.">
+    <meta property="og:title" content="Mason Wooldridge — Software Engineer">
+    <meta property="og:description" content="Software engineer graduating May 2027. AI tools, full-stack projects and professional experience in Lexington, Kentucky.">
     <meta property="og:image" content="https://masonwooldridge.github.io/images/og.png">
     <meta property="og:url" content="https://masonwooldridge.github.io/">
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Mason Wooldridge — CS + AI Student & Developer">
-    <meta name="twitter:description" content="AI engineering, workflow automation, full-stack software projects, and professional experience in Lexington, Kentucky.">
+    <meta name="twitter:title" content="Mason Wooldridge — Software Engineer">
+    <meta name="twitter:description" content="Software engineer graduating May 2027. AI tools, full-stack projects and professional experience in Lexington, Kentucky.">
     <meta name="twitter:image" content="https://masonwooldridge.github.io/images/og.png">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='8' fill='%232f4bf0'/><circle cx='7' cy='7' r='4' fill='%23f2b31b'/></svg>">
-    <script>
-        // Set the theme before first paint so nothing flashes.
-        (function () {
-            var d = document.documentElement, t = null;
-            d.classList.add('js');
-            try { t = localStorage.getItem('mw-theme'); } catch (e) {}
-            if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-            d.dataset.theme = t;
-        })();
-    </script>
+    <script>document.documentElement.classList.add('js');</script>
     <link rel="preload" as="image" href="images/planets/earth.jpg">
-    <link rel="preconnect" href="https://api.fontshare.com">
-    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700,900&display=swap" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Unbounded:wght@700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <a class="skip" href="#work">Skip to projects</a>
 
-    <header class="top">
-        <a class="handle" href="#top" aria-label="Mason Wooldridge, back to top">
-            <span class="avatar" aria-hidden="true">MW</span>
-            <span>@masonwooldridge</span>
-        </a>
-        <nav class="nav" aria-label="Main">
-            <a class="pill pill--on" href="#work">Work</a>
-            <a class="pill" href="#experience">Experience</a>
-            <a class="pill pill--wide" href="#education">Education</a>
-            <a class="pill" href="#contact">Contact</a>
-            <button type="button" class="toggle" id="theme-toggle" aria-pressed="false" aria-label="Dark mode"><span></span></button>
-        </nav>
-    </header>
+    <section class="hero" id="top">
+        <header class="top wrap">
+            <a class="handle" href="#top">mason wooldridge</a>
+            <nav class="nav" aria-label="Main">
+                <a href="#work">Work</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+                <a class="btn btn--sun btn--small" href="docs/Mason_Wooldridge_Resume_LaTeX.pdf" target="_blank" rel="noreferrer">Résumé ↗</a>
+            </nav>
+        </header>
 
-    <main>
-        <section class="hero" id="top">
-            <h1 class="headline" id="headline">
-                <span class="headline-a">Hey, I’m </span><span class="marker">Mason</span>
-            </h1>
+        <div class="hero-grid wrap">
+            <div class="intro">
+                <h1>Software engineer, graduating May&nbsp;2027.</h1>
+                <p class="lede">I’m Mason. I study CS, AI and math at the University of Kentucky, build AI tools as an intern at SVN® | Stone, and spent 16 months on enterprise Java at Valvoline. I’m looking for a full-time engineering role.</p>
+                <div class="actions">
+                    <a class="btn btn--disc" href="#work">See projects</a>
+                    <a class="btn btn--ghost" href="mailto:mason.tyler.wooldridge@gmail.com">Email me</a>
+                </div>
+            </div>
 
-            <div class="hero-grid">
+            <figure class="planet">
                 <div class="stage" id="stage">
-                    <p class="hint" id="hint">
-                        pull the planet
-                        <svg viewBox="0 0 60 40" fill="none" aria-hidden="true"><path d="M4 4c18 2 34 12 44 30" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M40 31l8 4 1-9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                    </p>
                     <div class="hit" id="hit" role="img" aria-label="A planet on a blue disc. Grab and stretch it; let go and it becomes the next planet."></div>
                     <div class="fallback" aria-hidden="true"><span class="fallback-disc"></span><span class="fallback-planet"></span></div>
                 </div>
+                <figcaption class="hint" id="hint">
+                    <span>Drag the planet. It’s a WebGL2 mesh I wrote from scratch.</span>
+                    <span class="now" aria-live="polite">Now orbiting <b id="planet-name">Earth</b> · <span id="planet-mood">home base</span></span>
+                </figcaption>
+            </figure>
+        </div>
 
-                <div class="bio">
-                    <p class="bio-lead">I build software that does real work.</p>
-                    <p>I’m a University of Kentucky senior studying computer science, AI, mathematics and mathematical economics, with 16 months of software development experience at Valvoline.</p>
-                    <p>Since November I’ve been the AI Engineering and Solutions Analyst Intern at SVN® | Stone Commercial Real Estate. I graduate in May 2027 and am looking for full-time engineering opportunities.</p>
-                </div>
+        <canvas class="planet-canvas" id="planet-canvas" aria-hidden="true"></canvas>
+        <div class="grab-ring" id="grab-ring" aria-hidden="true"></div>
+    </section>
 
-                <div class="side">
-                    <div class="meter" aria-live="polite">
-                        <div class="meter-row">
-                            <span>Now orbiting</span>
-                            <b id="planet-name">Earth</b>
-                        </div>
-                        <div class="meter-row meter-row--sub">
-                            <span>Status</span>
-                            <b id="planet-mood">home base</b>
-                        </div>
-                        <div class="meter-bar">
-                            <div class="meter-label"><span>Orbit stability</span><span id="stability-num">100%</span></div>
-                            <div class="bar"><div class="bar-fill" id="stability-bar"></div></div>
-                        </div>
+    <ul class="strip" aria-label="Where I work and study">
+        <li class="wrap-item"><span>Now · </span>SVN® | Stone Commercial Real Estate</li>
+        <li class="wrap-item"><span>Before · </span>Valvoline Retail Services</li>
+        <li class="wrap-item"><span>Studying · </span>University of Kentucky</li>
+    </ul>
+
+    <main>
+        <section class="work" id="work">
+            <div class="wrap">
+                <h2>Things I’ve shipped</h2>
+
+                <article class="project reveal">
+                    <div class="project-text">
+                        <h3>StatSplice</h3>
+                        <p>A sports draft game. Fill ten stat slots from real NBA, NFL and MLB seasons; percentile scoring decides who wins, and replay links let friends play the same draft.</p>
+                        <p class="badge"><b>~300</b> visits in its first month</p>
+                        <p class="stack">React · JavaScript · Vite · Cloudflare Pages</p>
+                        <p class="links"><a href="https://statsplice.com/" target="_blank" rel="noreferrer">Play it ↗</a><a href="https://github.com/masonwooldridge/StatSplice" target="_blank" rel="noreferrer">Code ↗</a></p>
                     </div>
-                    <div class="links">
-                        <a class="btn btn--disc" href="docs/Mason_Wooldridge_Resume_LaTeX.pdf" target="_blank" rel="noreferrer">Résumé ↗</a>
-                        <a class="btn" href="https://github.com/masonwooldridge" target="_blank" rel="noreferrer">GitHub ↗</a>
-                        <a class="btn" href="https://www.linkedin.com/in/mason-wooldridge" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+                    <a class="shot" href="https://statsplice.com/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="images/projects/statsplice.jpg" alt="" width="1512" height="757" loading="lazy">
+                    </a>
+                </article>
+
+                <article class="project project--flip reveal">
+                    <div class="project-text">
+                        <h3>StudyingMadeEasy</h3>
+                        <p>An AI tutor for your own course PDFs. It searches by meaning with pgvector, answers from what it finds, and opens the exact page behind every citation.</p>
+                        <p class="stack">Next.js · FastAPI · PostgreSQL · pgvector · RAG</p>
+                        <p class="links"><a href="https://studying-made-easy-sepia.vercel.app/" target="_blank" rel="noreferrer">Try it ↗</a><a href="https://github.com/masonwooldridge/StudyingMadeEasy" target="_blank" rel="noreferrer">Code ↗</a></p>
                     </div>
-                </div>
-            </div>
+                    <a class="shot shot--top" href="https://studying-made-easy-sepia.vercel.app/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="images/projects/studyingmadeeasy.jpg" alt="" width="1480" height="757" loading="lazy">
+                    </a>
+                </article>
 
-            <canvas class="planet-canvas" id="planet-canvas" aria-hidden="true"></canvas>
-            <div class="grab-ring" id="grab-ring" aria-hidden="true"></div>
-        </section>
+                <article class="project reveal">
+                    <div class="project-text">
+                        <h3>Pyraminx Search Lab</h3>
+                        <p>An optimal solver for a four-layer Pyraminx in C++20, running in the browser through WebAssembly. Across five depth-4 scrambles, the median search was:</p>
+                        <div class="versus">
+                            <div><b>26,764</b><span>nodes with breadth-first search</span></div>
+                            <div class="versus-win"><b>73</b><span>with A* and a pattern database</span></div>
+                        </div>
+                        <p class="stack">C++20 · A* · IDA* · Pattern databases · WebAssembly</p>
+                        <p class="links"><a href="https://masonwooldridge.github.io/pyraminx_astar/" target="_blank" rel="noreferrer">Live demo ↗</a><a href="https://github.com/masonwooldridge/pyraminx_astar" target="_blank" rel="noreferrer">Code ↗</a></p>
+                    </div>
+                    <a class="shot" href="https://masonwooldridge.github.io/pyraminx_astar/" target="_blank" rel="noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="images/projects/pyraminx.jpg" alt="" width="1212" height="560" loading="lazy">
+                    </a>
+                </article>
 
-        <ul class="strip" aria-label="Where I work and study">
-            <li class="strip-label">Now</li>
-            <li class="strip-name strip-name--a">SVN® | Stone Commercial Real Estate</li>
-            <li class="strip-label">Before</li>
-            <li class="strip-name strip-name--b">Valvoline Retail Services</li>
-            <li class="strip-label">Studying</li>
-            <li class="strip-name strip-name--c">University of Kentucky</li>
-        </ul>
-
-        <section class="section" id="work">
-            <div class="section-head reveal">
-                <p class="eyebrow">01 / Projects</p>
-                <h2>Things I’ve <em>shipped</em></h2>
-            </div>
-            <div class="cards">
-                <article class="card card--feature reveal">
-                    <div class="card-top"><span class="num">01</span><span class="kind">Published browser game</span></div>
-                    <h3>StatSplice</h3>
-                    <p>A sports draft game where players fill ten stat slots using NBA, NFL and MLB seasons, with percentile-based scoring and shareable replays so friends can play the same draft.</p>
-                    <p class="stat"><b>~300</b> visits and <b>400</b> page views, Oct 29 – Nov 28, 2026 <span>(Cloudflare Web Analytics)</span></p>
-                    <ul class="tags"><li>React</li><li>JavaScript</li><li>Vite</li><li>Cloudflare Pages</li></ul>
-                    <div class="card-links"><a href="https://statsplice.com/" target="_blank" rel="noreferrer">Play it ↗</a><a href="https://github.com/masonwooldridge/StatSplice" target="_blank" rel="noreferrer">Code ↗</a></div>
-                </article>
-                <article class="card reveal">
-                    <div class="card-top"><span class="num">02</span><span class="kind">AI study platform</span></div>
-                    <h3>StudyingMadeEasy</h3>
-                    <p>Turns course PDFs into a searchable library. Its AI tutor uses embeddings and retrieval-augmented generation to find relevant passages and cite the document and page behind its answers.</p>
-                    <ul class="tags"><li>Next.js</li><li>FastAPI</li><li>PostgreSQL</li><li>pgvector</li><li>RAG</li></ul>
-                    <div class="card-links"><a href="https://github.com/masonwooldridge/StudyingMadeEasy" target="_blank" rel="noreferrer">Code ↗</a></div>
-                </article>
-                <article class="card reveal">
-                    <div class="card-top"><span class="num">03</span><span class="kind">C++ / WebAssembly</span></div>
-                    <h3>Pyraminx Search Lab</h3>
-                    <p>A C++20 search lab comparing BFS, A* and memory-bounded IDA* with an animated browser visualizer. Across five depth-4 scrambles, A* with a pattern database expanded a median of 73 nodes versus 26,764 for BFS.</p>
-                    <ul class="tags"><li>C++20</li><li>Search algorithms</li><li>WebAssembly</li><li>Pattern databases</li></ul>
-                    <div class="card-links"><a href="https://masonwooldridge.github.io/pyraminx_astar/" target="_blank" rel="noreferrer">Live demo ↗</a><a href="https://github.com/masonwooldridge/pyraminx_astar" target="_blank" rel="noreferrer">Code ↗</a></div>
-                </article>
-                <article class="card reveal">
-                    <div class="card-top"><span class="num">04</span><span class="kind">Collection &amp; deck builder</span></div>
-                    <h3>StackSynergy</h3>
-                    <p>A Magic: The Gathering companion for organizing binders, tracking exact card printings, and building and playtesting decks. Currently developing price alerts with configurable buy and sell targets.</p>
-                    <ul class="tags"><li>React</li><li>TypeScript</li><li>Express</li><li>SQLite</li></ul>
-                    <div class="card-links"><a href="https://github.com/masonwooldridge/StackSynergy" target="_blank" rel="noreferrer">Code ↗</a></div>
-                </article>
-                <article class="card reveal">
-                    <div class="card-top"><span class="num">05</span><span class="kind">This site</span></div>
-                    <h3>Personal Portfolio</h3>
-                    <p>Plain HTML, CSS and JavaScript with a raw WebGL2 planet you can stretch like taffy: a 128×128 mesh, gaussian grabs and a damped spring.</p>
-                    <ul class="tags"><li>JavaScript</li><li>WebGL2</li><li>GLSL</li><li>Responsive design</li></ul>
-                    <div class="card-links"><a href="https://github.com/masonwooldridge/masonwooldridge.github.io" target="_blank" rel="noreferrer">Code ↗</a></div>
-                </article>
+                <p class="also reveal">Also building <b>StackSynergy</b>, a Magic: The Gathering collection and deck tool with multiplayer playtesting (<a href="https://github.com/masonwooldridge/StackSynergy" target="_blank" rel="noreferrer">code ↗</a>), and this site, with its hand-written WebGL planet (<a href="https://github.com/masonwooldridge/masonwooldridge.github.io" target="_blank" rel="noreferrer">code ↗</a>).</p>
             </div>
         </section>
 
-        <section class="section section--alt" id="experience">
-            <div class="section-head reveal">
-                <p class="eyebrow">02 / Experience</p>
-                <h2>Where I’ve <em>worked</em></h2>
-            </div>
+        <section class="experience wrap" id="experience">
+            <h2>Where I’ve worked</h2>
             <div class="roles">
                 <article class="role reveal">
-                    <div class="role-meta"><p class="when"><span class="dot"></span>Nov 2026 — Present</p><p class="org">SVN® | Stone Commercial Real Estate</p></div>
-                    <div class="role-body">
-                        <h3>AI Engineering &amp; Solutions Analyst Intern</h3>
-                        <ul>
-                            <li>Identify problems in how the office works and design solutions for them, using AI tools where they fit.</li>
-                            <li>Built a reusable Claude skill for property brochure creation and automated several recurring processes.</li>
-                            <li>Introduced a new approach to data storage and file management.</li>
-                            <li>Help employees use AI responsibly, including effective prompting and handling confidential information, while exploring AI workflows for commercial real estate underwriting.</li>
-                        </ul>
-                        <ul class="tags"><li>Claude Skills</li><li>Applied AI</li><li>Workflow Automation</li><li>Data management</li></ul>
-                    </div>
+                    <p class="when when--now">Nov 2026 – present</p>
+                    <h3>AI Engineering &amp; Solutions Analyst Intern</h3>
+                    <p class="org">SVN® | Stone Commercial Real Estate</p>
+                    <ul>
+                        <li>Find problems in how the office works and design solutions, using AI tools where they fit.</li>
+                        <li>Built a reusable Claude skill for property brochure creation and automated several recurring processes.</li>
+                        <li>Introduced a new approach to data storage and file management.</li>
+                        <li>Help colleagues use AI responsibly, including prompting and handling confidential information.</li>
+                    </ul>
                 </article>
                 <article class="role reveal">
-                    <div class="role-meta"><p class="when">May 2025 — Aug 2026</p><p class="org">Valvoline Retail Services</p></div>
-                    <div class="role-body">
-                        <h3>IT Development Co-Op</h3>
-                        <ul>
-                            <li>Completed 150 story points across 25 Agile sprints while developing and maintaining enterprise applications.</li>
-                            <li>Built features spanning Java and Spring Boot services, Hibernate persistence layers and Angular interfaces.</li>
-                            <li>Partnered with engineers, analysts and business stakeholders through refinement, implementation, testing, debugging and application support.</li>
-                            <li>Contributed to AI-enabled workflow automation and intelligent business applications.</li>
-                        </ul>
-                        <ul class="tags"><li>Java</li><li>Spring Boot</li><li>Hibernate</li><li>Angular</li><li>Agile / Scrum</li><li>Applied AI</li></ul>
-                    </div>
+                    <p class="when">May 2025 – Aug 2026</p>
+                    <h3>IT Development Co-Op</h3>
+                    <p class="org">Valvoline Retail Services</p>
+                    <ul>
+                        <li>Completed 150 story points across 25 Agile sprints on enterprise applications.</li>
+                        <li>Built features across Java and Spring Boot services, Hibernate persistence and Angular interfaces.</li>
+                        <li>Worked with engineers, analysts and stakeholders from refinement through testing and support.</li>
+                        <li>Contributed to AI-enabled workflow automation.</li>
+                    </ul>
                 </article>
                 <article class="role reveal">
-                    <div class="role-meta"><p class="when">Aug 2024 — Present</p><p class="org">University of Kentucky</p></div>
-                    <div class="role-body">
-                        <h3>Teaching Assistant &amp; Academic Tutor</h3>
-                        <ul>
-                            <li>Teach Python lab sections, hold office hours, grade assignments and help students debug their code.</li>
-                            <li>Tutor undergraduate mathematics and mentor engineering students through project development and collaborative problem solving.</li>
-                        </ul>
-                        <ul class="tags"><li>Python</li><li>Technical communication</li><li>Mentorship</li></ul>
-                    </div>
+                    <p class="when">Aug 2024 – present</p>
+                    <h3>Teaching Assistant &amp; Academic Tutor</h3>
+                    <p class="org">University of Kentucky</p>
+                    <ul>
+                        <li>Teach Python lab sections, hold office hours, grade assignments and help students debug.</li>
+                        <li>Tutor undergraduate mathematics and mentor engineering students on projects.</li>
+                    </ul>
                 </article>
+            </div>
+
+            <div class="edu reveal" id="education">
+                <h3>University of Kentucky</h3>
+                <p>Computer Science, Artificial Intelligence, Mathematics and Mathematical Economics. Graduating May 2027.</p>
+                <p class="edu-facts">3.80 GPA · National Merit Finalist · Presidential Scholarship</p>
             </div>
         </section>
 
-        <section class="section" id="education">
-            <div class="section-head reveal">
-                <p class="eyebrow">03 / Education</p>
-                <h2>What I’m <em>studying</em></h2>
-            </div>
-            <article class="edu reveal">
-                <img src="images/uky.jpeg" alt="University of Kentucky logo" width="96" height="96">
-                <div>
-                    <p class="kind">University of Kentucky · Lexington, KY</p>
-                    <h3>Bachelor’s degrees in progress</h3>
-                    <p class="edu-degrees">Computer Science, Artificial Intelligence, Mathematics, and Mathematical Economics. Expected graduation: May 2027.</p>
+        <section class="contact wrap" id="contact">
+            <div class="contact-card">
+                <h2>Let’s build something.</h2>
+                <p>Roles, projects or questions about anything here.</p>
+                <div class="actions">
+                    <a class="btn btn--white" href="mailto:mason.tyler.wooldridge@gmail.com">mason.tyler.wooldridge@gmail.com</a>
+                    <a class="btn btn--line" href="https://www.linkedin.com/in/mason-wooldridge" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+                    <a class="btn btn--line" href="https://github.com/masonwooldridge" target="_blank" rel="noreferrer">GitHub ↗</a>
+                    <a class="btn btn--line" href="docs/Mason_Wooldridge_Resume_LaTeX.pdf" target="_blank" rel="noreferrer">Résumé PDF ↗</a>
                 </div>
-                <dl class="facts">
-                    <div><dt>GPA</dt><dd>3.80<span> / 4.00</span></dd></div>
-                    <div><dt>Recognition</dt><dd>National Merit Finalist</dd></div>
-                    <div><dt>Award</dt><dd>Presidential Scholarship</dd></div>
-                </dl>
-            </article>
-        </section>
-
-        <section class="section section--contact" id="contact">
-            <div class="contact">
-                <div class="section-head reveal">
-                    <p class="eyebrow">04 / Contact</p>
-                    <h2>Let’s <em>talk</em></h2>
-                    <p class="contact-note">An opportunity, a project, or anything else: send a message and I’ll get back to you.</p>
-                    <div class="links">
-                        <a class="btn btn--disc" href="docs/Mason_Wooldridge_Resume_LaTeX.pdf" target="_blank" rel="noreferrer">View résumé ↗</a>
-                        <a class="btn" href="docs/Mason_Wooldridge_Resume_LaTeX.pdf" download="Mason_Wooldridge_Resume.pdf">Download PDF ↓</a>
-                    </div>
-                </div>
-                <form id="contact-form" class="form reveal">
-                    <label>Name<input type="text" id="name" name="name" autocomplete="name" required></label>
-                    <label>Email<input type="email" id="email" name="email" autocomplete="email" required></label>
-                    <label>Message<textarea id="message" name="message" rows="5" required></textarea></label>
-                    <button type="submit" class="btn btn--disc">Send message →</button>
-                    <p id="form-status" role="status"></p>
-                </form>
             </div>
         </section>
     </main>
 
-    <footer class="foot">
-        <span>Designed and built by Mason Wooldridge · © 2026</span>
+    <footer class="foot wrap">
+        <span>Mason Wooldridge · Lexington, KY · © 2026</span>
         <span>Planet textures: Solar System Scope (CC BY 4.0)</span>
     </footer>
 
