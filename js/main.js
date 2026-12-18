@@ -16,45 +16,6 @@ const order = Object.keys(planets);
 
 const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-/* ---------------- theme ---------------- */
-const toggle = document.getElementById('theme-toggle');
-const applyTheme = (t) => {
-  document.documentElement.dataset.theme = t;
-  toggle.setAttribute('aria-pressed', String(t === 'dark'));
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', t === 'dark' ? '#0e1015' : '#e8ebf1');
-};
-applyTheme(document.documentElement.dataset.theme || 'light');
-toggle.addEventListener('click', () => {
-  const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-  applyTheme(t);
-  try {
-    localStorage.setItem('mw-theme', t);
-  } catch {
-    /* not persisted; fine */
-  }
-});
-
-/* ---------------- headline fit ---------------- */
-// From 768px up, size the one-line headline to span its parent exactly and publish it as --mega.
-const headline = document.getElementById('headline');
-const hero = headline.parentElement;
-const wide = window.matchMedia('(min-width: 768px)');
-const fit = () => {
-  if (wide.matches) {
-    headline.style.fontSize = '100px';
-    const cs = getComputedStyle(hero);
-    const avail = hero.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-    const natural = headline.offsetWidth;
-    if (natural > 0) headline.style.fontSize = `${(100 * avail) / natural}px`;
-  } else {
-    headline.style.fontSize = '';
-  }
-  hero.style.setProperty('--mega', getComputedStyle(headline).fontSize);
-};
-fit();
-document.fonts?.ready.then(fit);
-new ResizeObserver(fit).observe(hero);
-
 /* ---------------- reveals ---------------- */
 const revealIO = new IntersectionObserver(
   (entries) =>
@@ -67,45 +28,13 @@ const revealIO = new IntersectionObserver(
 );
 document.querySelectorAll('.reveal').forEach((el) => revealIO.observe(el));
 
-/* ---------------- nav state ---------------- */
-const pills = [...document.querySelectorAll('.nav .pill')];
-const navIO = new IntersectionObserver(
-  (entries) =>
-    entries.forEach((e) => {
-      if (!e.isIntersecting) return;
-      pills.forEach((p) => p.classList.toggle('pill--on', p.getAttribute('href') === `#${e.target.id}`));
-    }),
-  {rootMargin: '-45% 0px -50% 0px'},
-);
-['work', 'experience', 'education', 'contact'].forEach((id) => navIO.observe(document.getElementById(id)));
-
-/* ---------------- contact form (opens the visitor's mail app) ---------------- */
-document.getElementById('contact-form').addEventListener('submit', (event) => {
-  event.preventDefault();
-  const name = document.getElementById('name').value.trim();
-  const email = document.getElementById('email').value.trim();
-  const message = document.getElementById('message').value.trim();
-  const status = document.getElementById('form-status');
-  if (!name || !email || !message) {
-    status.textContent = 'Please complete every field.';
-    return;
-  }
-  status.textContent = 'Opening your email app…';
-  window.location.href = `mailto:mason.tyler.wooldridge@gmail.com?subject=${encodeURIComponent(
-    `Portfolio message from ${name}`,
-  )}&body=${encodeURIComponent(`From: ${name} (${email})\n\n${message}`)}`;
-});
-
 /* ---------------- the planet ---------------- */
 const canvas = document.getElementById('planet-canvas');
 const stageEl = document.getElementById('stage');
 const hit = document.getElementById('hit');
 const ring = document.getElementById('grab-ring');
-const hint = document.getElementById('hint');
 const nameEl = document.getElementById('planet-name');
 const moodEl = document.getElementById('planet-mood');
-const numEl = document.getElementById('stability-num');
-const barEl = document.getElementById('stability-bar');
 
 function load(src) {
   return new Promise((resolve) => {
@@ -169,15 +98,11 @@ const failed = () => document.documentElement.classList.add('no-webgl');
   const downs = new Map();
 
   const report = () => {
-    const stability = Math.round((1 - e.heat) * 100);
-    const key = `${current}|${mood}|${stability}`;
+    const key = `${current}|${mood}`;
     if (key === reported) return;
     reported = key;
     nameEl.textContent = planets[current].name;
     moodEl.textContent = mood;
-    numEl.textContent = `${stability}%`;
-    barEl.style.width = `${stability}%`;
-    barEl.style.background = `color-mix(in oklab, var(--disc) ${stability}%, #e8412c)`;
   };
 
   const local = (ev) => {
@@ -238,7 +163,6 @@ const failed = () => document.documentElement.classList.add('no-webgl');
       mood = 'meteor strike';
     } else {
       pulls += 1;
-      hint.classList.add('is-gone');
       if (e.heat > 0.8) {
         e.kick(6);
         mood = 'knocked out of orbit';
